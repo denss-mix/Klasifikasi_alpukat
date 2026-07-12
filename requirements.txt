@@ -1,6 +1,6 @@
 pandas
 matplotlib
-seabornd
+seaborn
 scikit-learn 
 joblib
 streamlit>=1.32.0
